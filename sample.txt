@@ -1,0 +1,7 @@
+# User Authentication API
+
+A user authentication application developed using Python,
+FastAPI, SQLAlchemy and PostgreSQL.
+
+The application focuses on secure user registration,
+authentication and account management.
